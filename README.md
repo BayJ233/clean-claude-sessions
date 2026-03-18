@@ -13,13 +13,22 @@ Claude Code 会在 `~/.claude/projects` 目录下为每个项目保存对话历�
 
 ## 安装
 
+### 一键安装（推荐）
+
 ```bash
-/claude-command install github.com/YOUR_USERNAME/clean-claude-sessions
+curl -fsSL https://raw.githubusercontent.com/BayJ233/clean-claude-sessions/main/install.sh | bash
 ```
 
-或手动安装：
+### 手动安装
+
 ```bash
-git clone https://github.com/YOUR_USERNAME/clean-claude-sessions.git ~/.claude/commands/clean-claude-sessions
+git clone https://github.com/BayJ233/clean-claude-sessions.git ~/.claude/commands/clean-claude-sessions
+```
+
+### 更新
+
+```bash
+cd ~/.claude/commands/clean-claude-sessions && git pull
 ```
 
 ## 命令
